@@ -11,3 +11,23 @@
 
 6. Details page of patients from within the doctor's homepage
 - Here this page should be able to display the details about the patient's visits to a specific doctor.
+
+## Sprint Planning Meeting 
+Date : 04 April 2021
+Agenda of meeting : - Review/Recap( we can also recap and agree on whether are we using Flutter or Android Studio, as Ryan said he has no issues with whether we build an IOS/Android app) of the first meeting we had with our client(Ryan).
+
+- Check-up if everyone has read and understood the main objectives of sprint 1,  and the rubric that we can use to refer our work progress to.
+
+-  Dividing/Assignments of Tasks, taking into consideration the limitations that someone might be facing(e.g Laptop/pc issues).
+
+- Discussion on how our daily scrum meetings should be conducted and at what time.
+
+- Emphasis on communication amongst ourselves.
+
+- Questions that need Ryan's reply
+
+### Backlog Refinement
+-Please refer to Taiga
+
+#### Daily scrum Meetings
+- Please Refer to WhatsApp Chat Transcript 
